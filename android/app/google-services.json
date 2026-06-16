@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "728064866888",
+    "project_id": "godash-fda55",
+    "storage_bucket": "godash-fda55.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:728064866888:android:dae6a6525f18921fd2767d",
+        "android_client_info": {
+          "package_name": "com.godash.godash"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "728064866888-jrm0tictuuebbt8q07uq8oreiqv7uip4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.godash.godash",
+            "certificate_hash": "91d2ebd1b91fc13804af4108623c283e51b0953b"
+          }
+        },
+        {
+          "client_id": "728064866888-bvii6123kdq79pepuairtcjiv60t7u21.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARxpCCsPILhf1EZjoTjaVns8_1z2ML3F4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "728064866888-bvii6123kdq79pepuairtcjiv60t7u21.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
